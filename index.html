@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa-Rohrpost | Ein Kanister für ein anderes Spiel</title>
+<meta name="description" content="Ein inoffizieller DOS-Fanpatch verbindet Zak McKracken und Maniac Mansion. Anleitung, Screenshots und der Download für Casa-Rohrpost 1.0.">
+<meta name="theme-color" content="#181724"><link rel="icon" href="assets/kanister.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css">
+<style>.coverplate{display:block;width:100%;height:auto}</style>
+<meta property="og:image" content="https://forens1c.github.io/casa-rohrpost/assets/cover-ruecksendung.jpg">
+<meta property="og:title" content="Casa-Rohrpost | Mars → Herrenhaus"><meta property="og:description" content="Ein Benzinkanister. Zwei Spiele. Eine jahrzehntelange Zustellverzögerung.">
+<link rel="alternate" hreflang="de" href="https://forens1c.github.io/casa-rohrpost/"><link rel="alternate" hreflang="en" href="https://forens1c.github.io/casa-rohrpost/en/">
+</head>
+<body>
+<a class="skip" href="#haupt">Zum Inhalt</a>
+<header class="wrap top">
+  <div class="brand"><button type="button" class="brand-can" id="brand-can" aria-label="Kleiner Kanister" hidden><img src="assets/kanister.svg" alt="" width="24" height="24"></button><a href="#" aria-label="Casa-Rohrpost Start">CASA/ROHRPOST</a></div>
+  <nav aria-label="Inhalt"><a href="#geschichte">Geschichte</a><a href="#anleitung">Anleitung</a><a href="#technik">Technik</a><a href="#todo">To-do</a><a href="#download">Download</a><span class="languages" role="group" aria-label="Sprache"><a href="./" lang="de" hreflang="de" aria-current="page">DE</a><a href="en/" lang="en" hreflang="en" aria-label="English">EN</a></span></nav>
+</header>
+<main id="haupt">
+<section class="hero wrap" aria-labelledby="titel">
+  <div class="herotext">
+    <p class="eyebrow"><span class="dot"></span> PB LABS / INOFFIZIELLES FANPROJEKT</p>
+    <p class="series">ZAK McKRACKEN <span>×</span> MANIAC MANSION</p>
+    <h1 id="titel"><span>CASA</span><br>ROHRPOST</h1>
+    <p class="lead">Ein Kanister für ein anderes Spiel.</p>
+    <p class="hook">Ein schwerwiegendes dimensionsübergreifendes Zeitparadoxon, gelöst mit einer Standuhr, etwas Ätherdeklination und ganz normaler Rohrpost.</p>
+    <div class="actions"><a class="button" href="#download">↓ Fan-Patch 1.0</a><a class="button secondary" href="#geschichte">Was ist passiert?</a></div>
+  </div>
+  <figure class="poster">
+    <img class="coverplate" src="assets/cover-ruecksendung.jpg" width="1152" height="864" fetchpriority="high" alt="Illustriertes Fan-Cover: Zak auf dem Mars und Wendy vor dem Herrenhaus. Zwei gläserne Rohre verbinden beide Seiten, eines mit dem Benzinkanister und eines mit Zaks Manuskript.">
+    <figcaption class="platforms">
+      <ul class="platforms-list"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M2 4.8 11 3.5v8H2zm10-1.5L22 2v9.5H12zM2 12.5h9v8L2 19.2zm10 0h10V22l-10-1.4z"/></svg>Windows</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M15.9 1.5c.1 2.4-1.8 4.2-3.8 4.1-.2-2 1.8-4 3.8-4.1ZM19.7 8.5c-1.9 1.2-2.4 3.3-1.4 5.2.4.7 1 1.3 1.8 1.7-.7 2-2.4 5.1-4.3 5.1-.9 0-1.7-.6-3.3-.6-1.5 0-2.3.6-3.3.6-1.8 0-3.3-2.5-4.2-4.7-1.9-4.5-.2-9.2 3.9-9.2 1.3 0 2.3.7 3.4.7 1.2 0 2.3-.8 3.8-.8 1.4 0 2.7.7 3.6 2Z"/></svg>macOS</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2c-2.8 0-4.2 2-4.3 5.2 0 1.6-.4 2.4-1.1 3.5C4.7 13.2 4 15.3 5 17l-2 2c-.6.7.1 1.5 1 1.6l4.7.5c2 .7 4.6.7 6.6 0l4.7-.5c.9-.1 1.6-.9 1-1.6l-2-2c1-1.7.3-3.8-1.6-6.3-.7-1.1-1.1-1.9-1.1-3.5C16.2 4 14.8 2 12 2Z"/><ellipse cx="9.9" cy="7.5" rx=".8" ry="1.2" fill="var(--panel)"/><ellipse cx="14.1" cy="7.5" rx=".8" ry="1.2" fill="var(--panel)"/><path d="m9.5 10 2.5-1.2 2.5 1.2-2.5 1.3Z" fill="var(--orange)"/><ellipse cx="12" cy="16.1" rx="4" ry="3.7" fill="var(--panel)"/></svg>Linux</li></ul>
+      <span class="platforms-note">Desktop mit DOSBox · passende deutsche Original-Spieldateien (DOS V2) nötig.</span>
+    </figcaption>
+  </figure>
+</section>
+<div class="dispatch"><div class="wrap"><span><i></i> SENDUNG ZUGESTELLT</span><span>DOS / EGA</span><span>DEUTSCHE V2</span><span>FAN-PATCH 1.0</span></div></div>
+<section id="geschichte" class="wrap section story">
+  <p class="eyebrow">01 / DIE SACHE MIT DER ZEIT</p>
+  <div class="storygrid">
+   <div><h2>„Der ist für ein anderes Spiel.“</h2><p>1987 fehlt der Kettensäge in <em>Maniac Mansion</em> das Benzin. 1988 steht in <em>Zak McKracken</em> ein roter Kanister in einem Mars-Spind. Für ein anderes Spiel, sagt Zak. Stimmt. Nur hat jahrzehntelang niemand die Sendung zugestellt.</p>
+   <p>Wir haben das als Arbeitsauftrag verstanden. Zak schickt den Kanister von der Mars-Herberge aus ab. Mit einem metallischen Klack landet er im Herrenhaus, neben der Standuhr. Dass er in einem Spiel ankommt, das ein Jahr <em>vor</em> seinem Absender erschien, ist keine Fehlzustellung. Das ist Ätherdeklination.</p>
+   <div id="leserpost-1988"><h3>Leserpost von 1988</h3><p>Die Spielezeitschrift <em>ASM</em> druckte damals den falschen Tipp, man könne das Benzin aus dem Auto abzapfen. Laut Redaktion kamen daraufhin 150 Briefe mit der Frage, wo denn der Schlauch sei. <a href="https://blog.falkoloeffler.de/the-legend-of-the-chainsaw-fuel-in-maniac-mansion/">Die alten Heftausschnitte bei Falko Löffler</a>.</p><p><strong>Fast 40 Jahre später kommt die Antwort aus dem PB-Lab für angewandte Ätherdeklination: „Schlauch nicht gefunden. Rohr verlegt.“</strong></p></div>
+   </div>
+   <aside class="notice"><p class="eyebrow">GESUCHT / MITFREUEN ERLAUBT</p><p>Wir suchen keine Kundschaft. Wir suchen Menschen, die bei einem roten Kanister auf rotem Teppich dasselbe alberne Grinsen bekommen wie wir.</p><a href="#bilder">Den Klack in Bildern sehen <span aria-hidden="true">→</span></a></aside>
+  </div>
+</section>
+<section id="bilder" class="wrap section">
+  <p class="eyebrow">02 / ZUSTELLNACHWEIS</p><h2>Vom Spind zur Säge</h2>
+  <div class="shots">
+    <figure><a href="assets/versand.png"><img src="assets/versand.png" width="640" height="400" loading="lazy" alt="Zak vor der Sendeklappe: Ab die Post! Für ein anderes Spiel."></a><figcaption><b>01</b> Zak schickt den Kanister ab.</figcaption></figure>
+    <figure><a id="hatch-still" href="assets/flur.png"><img src="assets/flur.png" width="640" height="400" loading="lazy" alt="Wendy neben der Standuhr mit Kanister auf dem Teppich."></a><button class="listen-shot" id="hatch-clack" type="button" hidden aria-label="Rohrpost-Klack anhören"><img src="assets/flur.png" width="640" height="400" loading="lazy" alt=""><span class="listen-label" aria-hidden="true">♪ Klack anhören</span></button><figcaption><b>02</b> Wendy findet ihn neben der Standuhr. <a class="enlarge-shot" href="assets/flur.png" aria-label="Bild vergrößern: Wendy neben der Standuhr mit Kanister auf dem Teppich">Bild vergrößern</a><span id="audio-status" role="status"></span></figcaption></figure>
+    <figure><a href="assets/saege.png"><img src="assets/saege.png" width="640" height="400" loading="lazy" alt="Wendy in der Küche, die gestartete Kettensäge antwortet mit Räng-täng-täng."></a><figcaption><b>03</b> Vier Jahrzehnte später: Räng-täng-täng.</figcaption></figure>
+  </div><p class="small">Echte DOSBox-Aufnahmen, zum Vergrößern antippen. Das Titelbild ist eine separate Fanillustration.</p>
+</section>
+<section id="ruecksendung" class="wrap section" aria-labelledby="ruecksendung-titel">
+  <p class="eyebrow">02B / DIE RÜCKSENDUNG</p>
+  <h2 id="ruecksendung-titel">Steht bei dir auch alles schon drin?</h2>
+  <p class="return-lead">Schlauch nicht gefunden. Rohr verlegt. Damit wäre der Fall eigentlich erledigt. Im Zimmer des Grünen Tentakels nimmt Wendy die Schallplatte. Aus der Hülle rutschen ein abgerissener Brief und ein paar Seiten aus Zaks Drehbuch. Wendy liest die Adresse und hält inne: „Moment mal. Das ist unsere Standuhr.“</p>
+  <blockquote class="return-page">
+    <p class="return-typed"><small>GETIPPT / MARS-SZENE</small><br>Der Kanister ist für ein anderes Spiel. <del>Ende der Szene.</del></p>
+    <p class="return-hand">An Wendy. Neben die Standuhr.</p>
+    <p class="return-stamp">Nachtrag · PB-Lab für angewandte Ätherdeklination · 2026</p>
+  </blockquote>
+  <p class="return-lead">Die Spiele erschienen 1987 und 1988. Der Nachtrag ist von 2026 und steckt plötzlich in einer Plattenhülle von 1987. Aus dem alten „für ein anderes Spiel“ wurde eine Versandadresse. Wendy findet mitten in Zaks Geschichte genau die Änderung, die wir Jahrzehnte später geschrieben haben. Sobald ihre Säge läuft, schreibt sie auf derselben Seite zurück.</p>
+  <div class="shots return-shots">
+    <figure><a href="assets/ruecksendung/01-plattenhuelle-fund.png"><img src="assets/ruecksendung/01-plattenhuelle-fund.png" width="640" height="400" loading="lazy" decoding="async" alt="Wendy im Zimmer des Grünen Tentakels: Aus der Hülle fallen ein paar Seiten. Platte und Skriptseiten im Inventar."></a><figcaption><b>01</b> Fund in der Plattenhülle</figcaption></figure>
+    <figure><a href="assets/ruecksendung/02-adresse.png"><img src="assets/ruecksendung/02-adresse.png" width="640" height="400" loading="lazy" decoding="async" alt="Wendy liest: An Wendy. Neben die Standuhr."></a><figcaption><b>02</b> Die Adresse am Rand</figcaption></figure>
+    <figure><a href="assets/ruecksendung/03-wendys-antwort.png"><img src="assets/ruecksendung/03-wendys-antwort.png" width="640" height="400" loading="lazy" decoding="async" alt="Wendy an der Klappe: Angekommen. Läuft."></a><figcaption><b>03</b> Wendy schickt ihre Antwort</figcaption></figure>
+  </div>
+  <details class="return-spoiler">
+    <summary>Seite umdrehen<span>Spoiler: die Schlussszene auf dem Mars</span></summary>
+    <div class="shots return-last"><figure><a href="assets/ruecksendung/04-mars.png"><img src="assets/ruecksendung/04-mars.png" width="640" height="400" loading="lazy" decoding="async" alt="Zak vor der Rohrpostklappe auf dem Mars: Zak dreht die Seite um."></a></figure></div>
+  </details>
+  <p class="return-test">DOSBox unter Linux: Beide Richtungen und die Sperre gegen doppelte Zustellung geprüft. Ein zusammenhängender Testlauf mit demselben Spielstand-Paar; Raumsprünge nur für die Wege. Kein vollständiger Durchlauf beider Spiele. <strong><a href="#ruecksendung-download">Die Hin- und Rückfahrt als Patch 1.1.</a> Der Download von Casa-Rohrpost 1.0 bleibt unverändert.</strong></p>
+</section>
+<section id="anleitung" class="wrap section">
+  <p class="eyebrow">03 / INBETRIEBNAHME</p><h2>So bringst du die Post auf den Weg</h2>
+  <p class="command-note"><strong>Windows:</strong> Wenn <code>python3</code> nicht erkannt wird, verwende bei den Befehlen unten <code>py -3</code> (Python 3.9 oder neuer). Beispiel: <code>py -3 bauen.py ZAKMCKRK MANIAC Casa-Rohrpost</code>.</p>
+  <div class="guide">
+    <article><span class="index">01</span><h3>Arbeitskopien bauen</h3><p>Du brauchst Python 3.9 oder neuer, klassisches DOSBox und die passenden deutschen DOS-Dateien aus der Classic-Adventures-CD. Entpacke den Patch. Lege die passenden Originalordner <code>ZAKMCKRK</code> und <code>MANIAC</code> daneben und führe aus:</p><pre><code>python3 bauen.py ZAKMCKRK MANIAC Casa-Rohrpost</code></pre><p>Der Patch prüft die Ausgangsdateien und baut getrennte Spielordner. Die Originale und vorhandene Spielstände werden nicht überschrieben.</p><details><summary>Ich habe stattdessen die CD als BIN-Datei.</summary><p>Für das <a href="#cd-referenz">geprüfte CD-Abbild (Quelle und SHA‑256)</a> gibt es einen <a href="downloads/cd_entpacken.py" download>lokalen BIN-Entpacker</a>. Er prüft deine vorhandene BIN-Datei per SHA‑256 und lädt nichts aus dem Netz. Die Originalspiele sind im Patch nicht enthalten.</p><pre><code>python3 cd_entpacken.py "dein-CD-Abbild.bin" Originale
+python3 bauen.py Originale/ZAKMCKRK Originale/MANIAC Casa-Rohrpost</code></pre></details></article>
+    <article><span class="index">02</span><h3>Wendy wartet im Flur</h3><p>Starte einmal Maniac Mansion aus <code>Casa-Rohrpost/Maniac</code>, etwa mit <code>dosbox -conf casa-rohrpost.conf</code> aus diesem Ordner. Spiele bis zum Flur mit der Standuhr. Speichere den begonnenen, noch unzugestellten Stand in <strong>Slot E</strong>. Beende DOSBox.</p><p>Für die Übergabe muss ein vor der Zustellung gespeicherter Stand als Basis vorliegen. Das Download-ZIP enthält keine Saves.</p></article>
+    <article><span class="index">03</span><h3>Mars: Ab die Post</h3><p>Starte den Wrapper aus dem Patch-Ordner. Der letzte Pfad muss ein neuer Empfangsordner außerhalb der beiden Spielordner sein.</p><pre><code>python3 start.py Casa-Rohrpost/Zak Casa-Rohrpost/Maniac Empfang --zak-slot F --maniac-basis E --ziel-slot C</code></pre><p>In der Mars-Herberge den linken Spind öffnen, den Benzin-Kanister nehmen und mit der Sendeklappe an der Säule zwischen Spind und Betten benutzen. <strong>F5 → Spiel speichern → F</strong>; dann DOSBox schließen. Bei ausgeschalteter Maus hilft im Spiel <kbd>Umschalt</kbd>+<kbd>M</kbd>.</p></article>
+    <article><span class="index">04</span><h3>Herrenhaus: Klappe auf</h3><p>Eine neue Versandmarke in F erzeugt aus Basis E den Empfangsstand <strong>C</strong> und lädt ihn in Maniac Mansion. Öffne die Klappe neben der Standuhr, nimm den Kanister, benutze ihn in der Küche mit der Kettensäge und schalte sie ein.</p><p>Wenn du lieber selbst laden möchtest, starte den Wrapper mit <code>--ohne-autoload</code> und lade C über F5. Für einen eigenen DOSBox-Pfad: <code>--dosbox "/Pfad/zu/dosbox"</code>.</p></article>
+  </div>
+</section>
+<section id="technik" class="wrap section">
+  <p class="eyebrow">04 / WERKSTATTBERICHT</p><h2>Was wir wirklich gebaut haben</h2>
+  <div class="tech">
+    <article><h3>Ein Inventar mit Gedächtnis</h3><p>Im geprüften deutschen Zak-Interpreter wurde die Inventar-ID in den betreffenden Pfaden auf acht Bit verkürzt. #479 landete so bei #223. Die Änderung erhält die volle ID sowohl in der Anzeige als auch bei der Auswahl. Kein reguläres Item wurde dafür ersetzt.</p></article>
+    <article><h3>Wann startet Maniac Mansion?</h3><p><strong>Nicht beim Abschicken.</strong> Wenn du Zak über den Casa-Rohrpost-Starter spielst, schickst du den Kanister auf dem Mars ab, speicherst in <strong>Slot F</strong> und beendest DOSBox. Erst dann startet der Starter <em>Maniac Mansion</em> und lädt standardmäßig <strong>Slot C</strong>. Wenn du <strong>Slot E</strong> wie in der Anleitung im Flur angelegt hast, steht Wendy schon neben der Standuhr. Die Klappe öffnest du selbst.</p><p>Technisch: Der Starter ändert nur das Bereit-Bit bei <code>0x0498</code> in einer Kopie von Slot E und legt sie als C ab. Ohne neue Versandmarke startet kein Empfang. Die Zustellmarke verhindert eine zweite Kapsel.</p></article>
+    <article><h3>Das Auge spielt mit</h3><p>Beim Aufnehmen verschwindet der Kanister aus dem offenen Mars-Spind. Sein rotes Motiv taucht nach der Zustellung neben der Standuhr auf, verschwindet vom Teppich und erscheint als „Benzin-Kanister“ im Inventar. In der Küche startet die betankte Säge mit dem kurzen Garagentor-Sound #40.</p></article>
+    <article><h3>Was geprüft wurde</h3><p><strong>Rohrpost:</strong> In DOSBox lief der Weg vom Mars-Versand bis zur laufenden Kettensäge. Auch die Gegenprobe ohne Versand wurde geprüft. Für diesen Mars-Test gab es einen separaten Diagnose-Kurzstart.</p><p><strong>Normaler Spielstart:</strong> Beide gepatchten deutschen DOS-V2-Spiele wurden in DOSBox unter Linux vom normalen Start angespielt, ohne einen Spielstand zu laden und ohne die Rohrpost zu benutzen.</p><ul><li><em>Zak McKracken:</em> Sushi im Glas aufgenommen, im Inventar ausgewählt und vom Startzimmer ins Wohnzimmer gewechselt.</li><li><em>Maniac Mansion:</em> Schlüssel unter der Fußmatte gefunden, Haustür aufgeschlossen und über Flur und Küche bis zu Daves Gefangennahme im Keller gespielt.</li></ul><p>In diesen Szenen fiel kein Fehler auf. <strong>Ein vollständiger Durchlauf bis zum Abspann steht für beide Spiele noch aus.</strong> Das ist kein ScummVM- oder iPhone-Release.</p><h4 id="spieltest">Testspieler gesucht!</h4><p>Mit <strong>DOSBox auf Windows, macOS oder Linux</strong> und den passenden <strong>deutschen Original-Spieldateien (DOS V2)</strong> kannst du mitmachen. Unser bisheriger Test lief unter Linux; Rückmeldungen von Windows und macOS sind besonders willkommen.</p><p>Wer hat Lust, die gepatchte deutsche DOS-Fassung von <em>Zak McKracken</em> oder <em>Maniac Mansion</em> vom Intro bis zum Abspann zu spielen? Besonders spannend ist ein normaler Durchlauf, bei dem du die Rohrpost ignorierst. Auch ein einzelnes Spiel und ein fehlerfreier Durchlauf helfen.</p><p>Nenne bitte Spiel, Betriebssystem, DOSBox-Version, ob die Rohrpost unbenutzt blieb und wie weit du gekommen bist. Wenn etwas hakt: Was war der letzte Schritt vor dem Problem? Bitte keine Original-Spieldateien anhängen.</p><p><a href="https://github.com/forens1c/casa-rohrpost/issues/new?title=%5BSpieltest%5D%20&amp;body=Spiel%3A%0ABetriebssystem%20und%20DOSBox-Version%3A%0ARohrpost%20ignoriert%3A%20ja%2Fnein%0AFortschritt%3A%0ABeobachtungen%20oder%20Schritte%20zum%20Nachstellen%3A%0A">Testbericht auf GitHub schreiben</a></p></article>
+  </div>
+  <details><summary>Die sechs geänderten Dateien und die Herkunft</summary>
+  <p>Im Vergleich der beiden Spielordner mit dem deutschen CD-Abbild waren 109 von 115 Dateien bytegleich. Geändert: Zak <code>ZAKEXE.EXE</code>, <code>00.LFL</code>, <code>28.LFL</code>; Maniac <code>00.LFL</code>, <code>07.LFL</code>, <code>10.LFL</code>. Maniacs EXE blieb unverändert. Die geladenen Empfangsdaten sind separate Arbeitskopien.</p>
+  <p id="handbuch-quelle"><strong>Originalhandbuch:</strong> <a href="https://www.mocagh.org/lucasfilm/lucasartsclassicadv-manual.pdf#page=5">LucasArts Classic Adventures, Sammelhandbuch (englisches PDF, Inhaltsverzeichnis)</a>. Enthält Maniac Mansion, Zak McKracken and the Alien Mindbenders, Indiana Jones and the Last Crusade, Loom und The Secret of Monkey Island. <a href="https://www.mocagh.org/lucasfilm/lucasartsclassicadv-manual.pdf#page=11">Maniac Mansion: Sicherheitstür und Nuke’m Alarms</a>.</p>
+  <p id="cd-referenz" style="scroll-margin-top:5rem">Geprüfte Ausgangsreferenz: <em>LucasArts Classic Adventures</em>, deutsche IBM-PC-CD. Referenzdatei: <code>LucasArts Classic Adventures (Germany).bin</code>. SHA‑256:</p>
+  <code class="hash">51fcadfdd337759a5b51f1a333212730d8c45c746b6e3ca413f8512c558f8b4e</code>
+  <p>Der Hash vergleicht konkrete Bytes. Er ist keine Hersteller-Signatur oder Freigabe zur Weiterverbreitung.</p></details>
+  <p class="small"><em>Werkstattnotiz:</em> Der kleine Kanister ganz oben gibt sein Geheimnis erst preis, wenn man ihn nicht gleich wieder loslässt.</p>
+  <details class="room-spoiler">
+    <summary>Spoiler: Hinweis auflösen</summary>
+    <p><strong>Am Handy:</strong> Halte den kleinen Kanister oben links neben „CASA/ROHRPOST“ kurz gedrückt.</p>
+    <p><strong>Am Rechner:</strong> Tippe <code>*ch4mysocks</code> direkt auf der Seite, ohne Eingabefeld. Drück dann <kbd>F7</kbd>.</p>
+    <p>In beiden Fällen erscheint <code>RoomColor?</code>. Wähle eine Farbe für die Seite; mit „Original“ setzt du die Palette wieder zurück. Das ist eine Anspielung auf den Tastatur-Debugmodus in Zak, kein Schalter für WINDEX.</p>
+  </details>
+</section>
+<section id="todo" class="wrap section">
+  <p class="eyebrow">05 / PROJEKTSTAND</p><h2>To-do</h2>
+  <div class="notice"><p class="eyebrow">ERLEDIGT · <time datetime="2026-12-09">9. Dezember 2026</time></p><h3>Portierung für die englische DOS-Fassung</h3>
+    <p>Casa-Rohrpost 1.0 (Hinweg) und 1.1 (Hin- und Rückweg) sind für die englischen DOS-V2-Spieldateien der <em>LucasArts Classic Adventures</em>-Diskettenausgabe von 1992 verfügbar. Der Download enthält englische Dialoge, einen Klickinstaller und eine englische Anleitung.</p>
+    <p class="small">Hin- und Rückweg in DOSBox unter Linux getestet. <a href="en/#english-dos-download" hreflang="en">Zur englischen Ausgabe mit Download, Screenshots und genauer Diskettenquelle →</a></p>
+  </div>
+</section>
+<section id="download" class="wrap section landing">
+  <p class="eyebrow">06 / ABHOLSTELLE</p><h2>Die Rohrpost zum Selberbauen</h2>
+  <article class="return-download" id="ruecksendung-download" aria-labelledby="ruecksendung-download-titel">
+    <p class="eyebrow">NEU / HIN- UND RÜCKFAHRT</p><h3 id="ruecksendung-download-titel">Casa-Rohrpost 1.1 · Die Rücksendung</h3>
+    <p>Der Kanister reist vom Mars ins Herrenhaus. Nach dem Start der Säge schickt Wendy Zaks Drehbuchseiten zurück. Version 1.1 enthält beide Richtungen und steht getrennt neben 1.0.</p>
+    <p>Du brauchst die passenden deutschen DOS-V2-Spieldateien der Classic-Adventures-CD, Python 3.10+ und DOSBox. Das ZIP enthält beide Baustufen und die Anleitung. Kein separater 1.0-Download nötig.</p>
+    <p class="small">Für die Übergabe legst du selbst den Maniac-Spielstand E vor dem Aufheben der Schallplatte an. In Zak speicherst du nach dem Versand auf dem Mars in F. Keine Originalspiele, Spielstände oder Emulatoren im ZIP.</p>
+    <div class="actions"><a href="downloads/Casa-Rohrpost-Ruecksendung-1.1.zip" download class="button">↓ Patch 1.1 · ZIP</a><a href="downloads/Casa-Rohrpost-Ruecksendung-1.1.zip.sha256" class="button secondary" download>SHA‑256</a></div>
+  </article>
+  <article class="return-download" id="klickinstaller" aria-labelledby="klickinstaller-titel">
+    <p class="eyebrow">OPTIONAL / MIT MENÜ</p><h3 id="klickinstaller-titel">Casa-Rohrpost Klickinstaller</h3>
+    <p>Ordner auswählen, <strong>1.0 (nur Hinweg)</strong> oder <strong>1.1 (Hin- und Rückweg)</strong> anklicken und eine eigene Spielkopie bauen. Der Installer enthält nur Casa-Rohrpost.</p>
+    <p>Unterstützt die <strong>deutschen DOS-V2-Originalordner</strong> <code>ZAKMCKRK</code> und <code>MANIAC</code> der <em>LucasArts Classic Adventures</em>-CD. Keine englische Fassung und kein CD-Abbild direkt im Menü. Der Installer verwendet Python 3.10+; zum Spielen brauchst du separat DOSBox.</p>
+    <div class="actions"><a href="downloads/Casa-Rohrpost-Klickinstaller.zip" download class="button">↓ Klickinstaller · ZIP</a><a href="downloads/Casa-Rohrpost-Klickinstaller.zip.sha256" class="button secondary" download>SHA‑256</a></div>
+    <p class="small">Der Installer bietet nur die zwei Rohrpost-Fassungen an. Windows und macOS wurden nicht nativ getestet. Keine Spiele, Spielstände oder Emulatoren im ZIP.</p>
+  </article>
+  <p class="eyebrow">ORIGINAL-CROSSOVER / NUR HINWEG</p>
+  <p>Der Download enthält den Fan-Patch, Installer-Skripte, Tests und die README, aber keine Originalspiele, Spielstände oder Emulator-Binärdateien. Verwende deine passenden Originaldateien.</p>
+  <div class="actions"><a href="downloads/Casa-Rohrpost-DOSBox-1.0.zip" download class="button">↓ Patch 1.0 · ZIP</a><a href="downloads/SHA256SUMS.txt" class="button secondary">SHA‑256</a></div>
+  <p class="small">Original und Patch bleiben voneinander getrennt. Das Ende der Leitung führst du zusammen.</p>
+</section>
+</main>
+<footer class="wrap footer"><div><strong>CASA/ROHRPOST</strong><p>PB Labs · Inoffizielles, nicht kommerzielles Fanprojekt. Nicht mit den Rechteinhabern verbunden.</p></div><a href="https://github.com/forens1c/casa-rohrpost">Projekt auf GitHub ↗</a></footer>
+<dialog id="room-color" aria-labelledby="room-color-title" class="room-color">
+  <form method="dialog">
+    <p class="eyebrow">CASA / VERSTECKTER FARBTEST</p><h2 id="room-color-title">RoomColor?</h2>
+    <p>Nur die Kulisse dieser Webseite ändert sich.</p>
+    <div class="swatches" role="group" aria-label="Farbpalette">
+      <button value="default">Original</button><button value="amber">Bernstein</button><button value="indigo">Nachtblau</button><button value="green">Phosphorgrün</button>
+    </div>
+    <button class="room-close" value="cancel" autofocus>Schließen</button>
+  </form>
+</dialog>
+<script src="assets/rohrpost.js" defer></script>
+</body></html>
