@@ -24,7 +24,8 @@
     <h1 id="titel"><span>CASA</span><br>ROHRPOST</h1>
     <p class="lead">Ein Kanister für ein anderes Spiel.</p>
     <p class="hook">Ein schwerwiegendes dimensionsübergreifendes Zeitparadoxon, gelöst mit einer Standuhr, etwas Ätherdeklination und ganz normaler Rohrpost.</p>
-    <div class="actions"><a class="button" href="#download">↓ Fan-Patch 1.0</a><a class="button secondary" href="#geschichte">Was ist passiert?</a></div>
+    <div class="actions"><a class="button" href="#ruecksendung-download">↓ Patch 1.1 · empfohlen</a><a class="button secondary" href="#geschichte">Was ist passiert?</a></div>
+    <p class="small"><strong>1.1:</strong> Kanister hin, Wendys Antwort zurück. <strong>1.0:</strong> nur der Hinweg. Der <a href="#klickinstaller">Klickinstaller</a> lässt dich die gewünschte Fassung bauen.</p>
   </div>
   <figure class="poster">
     <img class="coverplate" src="assets/cover-ruecksendung.jpg" width="1152" height="864" fetchpriority="high" alt="Illustriertes Fan-Cover: Zak auf dem Mars und Wendy vor dem Herrenhaus. Zwei gläserne Rohre verbinden beide Seiten, eines mit dem Benzinkanister und eines mit Zaks Manuskript.">
@@ -34,7 +35,7 @@
     </figcaption>
   </figure>
 </section>
-<div class="dispatch"><div class="wrap"><span><i></i> SENDUNG ZUGESTELLT</span><span>DOS / EGA</span><span>DEUTSCHE V2</span><span>FAN-PATCH 1.0</span></div></div>
+<div class="dispatch"><div class="wrap"><span><i></i> SENDUNG ZUGESTELLT</span><span>DOS / EGA</span><span>DEUTSCHE V2</span><span>FAN-PATCH 1.0 / 1.1</span></div></div>
 <section id="geschichte" class="wrap section story">
   <p class="eyebrow">01 / DIE SACHE MIT DER ZEIT</p>
   <div class="storygrid">
@@ -76,9 +77,10 @@
 </section>
 <section id="anleitung" class="wrap section">
   <p class="eyebrow">03 / INBETRIEBNAHME</p><h2>So bringst du die Post auf den Weg</h2>
-  <p class="command-note"><strong>Windows:</strong> Wenn <code>python3</code> nicht erkannt wird, verwende bei den Befehlen unten <code>py -3</code> (Python 3.9 oder neuer). Beispiel: <code>py -3 bauen.py ZAKMCKRK MANIAC Casa-Rohrpost</code>.</p>
+  <p class="command-note"><strong>Mit Menü:</strong> Der <a href="#klickinstaller">Klickinstaller</a> baut die gewünschte Fassung. Die Befehle unten zeigen den ursprünglichen Hinweg (1.0); die manuelle Anleitung für 1.1 liegt als <code>START-HIER.txt</code> im <a href="#ruecksendung-download">1.1-Paket</a>.</p>
+  <p class="command-note"><strong>Windows:</strong> Wenn <code>python3</code> nicht erkannt wird, verwende bei den Befehlen unten <code>py -3</code> (Python 3.10 oder neuer). Beispiel: <code>py -3 bauen.py ZAKMCKRK MANIAC Casa-Rohrpost</code>.</p>
   <div class="guide">
-    <article><span class="index">01</span><h3>Arbeitskopien bauen</h3><p>Du brauchst Python 3.9 oder neuer, klassisches DOSBox und die passenden deutschen DOS-Dateien aus der Classic-Adventures-CD. Entpacke den Patch. Lege die passenden Originalordner <code>ZAKMCKRK</code> und <code>MANIAC</code> daneben und führe aus:</p><pre><code>python3 bauen.py ZAKMCKRK MANIAC Casa-Rohrpost</code></pre><p>Der Patch prüft die Ausgangsdateien und baut getrennte Spielordner. Die Originale und vorhandene Spielstände werden nicht überschrieben.</p><details><summary>Ich habe stattdessen die CD als BIN-Datei.</summary><p>Für das <a href="#cd-referenz">geprüfte CD-Abbild (Ausgabe und SHA‑256)</a> gibt es einen <a href="downloads/cd_entpacken.py" download>lokalen BIN-Entpacker</a>. Er prüft deine vorhandene BIN-Datei per SHA‑256 und lädt nichts aus dem Netz. Die Originalspiele sind im Patch nicht enthalten.</p><pre><code>python3 cd_entpacken.py "dein-CD-Abbild.bin" Originale
+    <article><span class="index">01</span><h3>Arbeitskopien bauen</h3><p>Für diese Anleitung empfehlen wir Python 3.10 oder neuer. Du brauchst außerdem klassisches DOSBox und die passenden deutschen DOS-Dateien aus der Classic-Adventures-CD. Entpacke den Patch. Lege die passenden Originalordner <code>ZAKMCKRK</code> und <code>MANIAC</code> daneben und führe aus:</p><pre><code>python3 bauen.py ZAKMCKRK MANIAC Casa-Rohrpost</code></pre><p>Der Patch prüft die Ausgangsdateien und baut getrennte Spielordner. Die Originale und vorhandene Spielstände werden nicht überschrieben.</p><details><summary>Ich habe stattdessen die CD als BIN-Datei.</summary><p>Für das <a href="#cd-referenz">geprüfte CD-Abbild (Ausgabe und SHA‑256)</a> gibt es einen <a href="downloads/cd_entpacken.py" download>lokalen BIN-Entpacker</a>. Er prüft deine vorhandene BIN-Datei per SHA‑256 und lädt nichts aus dem Netz. Die Originalspiele sind im Patch nicht enthalten.</p><pre><code>python3 cd_entpacken.py "dein-CD-Abbild.bin" Originale
 python3 bauen.py Originale/ZAKMCKRK Originale/MANIAC Casa-Rohrpost</code></pre></details></article>
     <article><span class="index">02</span><h3>Wendy wartet im Flur</h3><p>Starte einmal Maniac Mansion aus <code>Casa-Rohrpost/Maniac</code>, etwa mit <code>dosbox -conf casa-rohrpost.conf</code> aus diesem Ordner. Spiele bis zum Flur mit der Standuhr. Speichere den begonnenen, noch unzugestellten Stand in <strong>Slot E</strong>. Beende DOSBox.</p><p>Für die Übergabe muss ein vor der Zustellung gespeicherter Stand als Basis vorliegen. Das Download-ZIP enthält keine Saves.</p></article>
     <article><span class="index">03</span><h3>Mars: Ab die Post</h3><p>Starte den Wrapper aus dem Patch-Ordner. Der letzte Pfad muss ein neuer Empfangsordner außerhalb der beiden Spielordner sein.</p><pre><code>python3 start.py Casa-Rohrpost/Zak Casa-Rohrpost/Maniac Empfang --zak-slot F --maniac-basis E --ziel-slot C</code></pre><p>In der Mars-Herberge den linken Spind öffnen, den Benzin-Kanister nehmen und mit der Sendeklappe an der Säule zwischen Spind und Betten benutzen. <strong>F5 → Spiel speichern → F</strong>; dann DOSBox schließen. Bei ausgeschalteter Maus hilft im Spiel <kbd>Umschalt</kbd>+<kbd>M</kbd>.</p></article>
@@ -117,20 +119,20 @@ python3 bauen.py Originale/ZAKMCKRK Originale/MANIAC Casa-Rohrpost</code></pre><
 <section id="download" class="wrap section landing">
   <p class="eyebrow">06 / ABHOLSTELLE</p><h2>Die Rohrpost zum Selberbauen</h2>
   <article class="return-download" id="ruecksendung-download" aria-labelledby="ruecksendung-download-titel">
-    <p class="eyebrow">NEU / HIN- UND RÜCKFAHRT</p><h3 id="ruecksendung-download-titel">Casa-Rohrpost 1.1 · Die Rücksendung</h3>
-    <p>Der Kanister reist vom Mars ins Herrenhaus. Nach dem Start der Säge schickt Wendy Zaks Drehbuchseiten zurück. Version 1.1 enthält beide Richtungen und steht getrennt neben 1.0.</p>
-    <p>Du brauchst die passenden deutschen DOS-V2-Spieldateien der Classic-Adventures-CD, Python 3.10+ und DOSBox. Das ZIP enthält beide Baustufen und die Anleitung. Kein separater 1.0-Download nötig.</p>
+    <p class="eyebrow">EMPFOHLEN / HIN- UND RÜCKWEG</p><h3 id="ruecksendung-download-titel">Casa-Rohrpost 1.1 · Die Rücksendung</h3>
+    <p>Der Kanister reist vom Mars ins Herrenhaus. Nach dem Start der Säge schickt Wendy Zaks Drehbuchseiten zurück. Version 1.1 enthält den kompletten Hin- und Rückweg.</p>
+    <p>Du brauchst die passenden deutschen DOS-V2-Spieldateien der Classic-Adventures-CD, Python 3.10+ und DOSBox. Das 1.1-ZIP enthält alles für beide Richtungen samt Anleitung.</p>
     <p class="small">Für die Übergabe legst du selbst den Maniac-Spielstand E vor dem Aufheben der Schallplatte an. In Zak speicherst du nach dem Versand auf dem Mars in F. Keine Originalspiele, Spielstände oder Emulatoren im ZIP.</p>
     <div class="actions"><a href="downloads/Casa-Rohrpost-Ruecksendung-1.1.zip" download class="button">↓ Patch 1.1 · ZIP</a><a href="downloads/Casa-Rohrpost-Ruecksendung-1.1.zip.sha256" class="button secondary" download>SHA‑256</a></div>
   </article>
   <article class="return-download" id="klickinstaller" aria-labelledby="klickinstaller-titel">
-    <p class="eyebrow">OPTIONAL / MIT MENÜ</p><h3 id="klickinstaller-titel">Casa-Rohrpost Klickinstaller</h3>
+    <p class="eyebrow">INSTALLATION / MIT MENÜ</p><h3 id="klickinstaller-titel">Casa-Rohrpost Klickinstaller</h3>
     <p>Ordner auswählen, <strong>1.0 (nur Hinweg)</strong> oder <strong>1.1 (Hin- und Rückweg)</strong> anklicken und eine eigene Spielkopie bauen. Der Installer enthält nur Casa-Rohrpost.</p>
     <p>Unterstützt die <strong>deutschen DOS-V2-Originalordner</strong> <code>ZAKMCKRK</code> und <code>MANIAC</code> der <em>LucasArts Classic Adventures</em>-CD. Keine englische Fassung und kein CD-Abbild direkt im Menü. Der Installer verwendet Python 3.10+; zum Spielen brauchst du separat DOSBox.</p>
     <div class="actions"><a href="downloads/Casa-Rohrpost-Klickinstaller.zip" download class="button">↓ Klickinstaller · ZIP</a><a href="downloads/Casa-Rohrpost-Klickinstaller.zip.sha256" class="button secondary" download>SHA‑256</a></div>
     <p class="small">Der Installer bietet nur die zwei Rohrpost-Fassungen an. Windows und macOS wurden nicht nativ getestet. Keine Spiele, Spielstände oder Emulatoren im ZIP.</p>
   </article>
-  <p class="eyebrow">ORIGINAL-CROSSOVER / NUR HINWEG</p>
+  <p class="eyebrow">ALTERNATIVE / 1.0 NUR HINWEG</p>
   <p>Der Download enthält den Fan-Patch, Installer-Skripte, Tests und die README, aber keine Originalspiele, Spielstände oder Emulator-Binärdateien. Verwende deine passenden Originaldateien.</p>
   <div class="actions"><a href="downloads/Casa-Rohrpost-DOSBox-1.0.zip" download class="button">↓ Patch 1.0 · ZIP</a><a href="downloads/SHA256SUMS.txt" class="button secondary">SHA‑256</a></div>
   <p class="small">Original und Patch bleiben voneinander getrennt. Das Ende der Leitung führst du zusammen.</p>

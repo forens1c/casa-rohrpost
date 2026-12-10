@@ -24,7 +24,8 @@
     <h1 id="titel"><span>CASA</span><br><span class="hero-english-title">TUBE MAIL</span></h1>
     <p class="lead">A gas can for another game.</p>
     <p class="hook">A grave interdimensional time paradox, resolved with a grandfather clock, a little æther declination, and an otherwise ordinary pneumatic tube.</p>
-    <div class="actions"><a class="button" href="#english-dos-download">↓ English DOS patch · 1.0 + 1.1</a><a class="button secondary" href="#geschichte">What happened?</a></div>
+    <div class="actions"><a class="button" href="#english-dos-download">↓ English DOS download</a><a class="button secondary" href="#geschichte">What happened?</a></div>
+    <p class="small"><strong>1.1 (recommended):</strong> Send the gas can and get Wendy’s reply. <strong>1.0:</strong> Outbound only. The included Click Installer lets you choose which version to build.</p>
   </div>
   <figure class="poster">
     <img class="coverplate" src="../assets/cover-ruecksendung.jpg" width="1152" height="864" fetchpriority="high" alt="Illustrated fan cover: Zak on Mars and Wendy outside the mansion, linked by two glass tubes carrying the gas can and Zak’s manuscript.">
@@ -55,7 +56,7 @@
 </section>
 <section id="ruecksendung" class="wrap section" aria-labelledby="ruecksendung-titel">
   <p class="eyebrow">02B / RETURN TO SENDER</p>
-  <h2 id="ruecksendung-titel">Is it all written down in your game, too?</h2>
+  <h2 id="ruecksendung-titel">Does your script say that, too?</h2>
   <p class="return-lead">Couldn’t find the hose. Installed a tube. That should have been the end of it. Then Wendy picks up a record in Green Tentacle’s room, and a torn letter and a few pages from Zak’s script slip out of the sleeve. She reads the address and stops: “Wait a second. That’s our grandfather clock.”</p>
   <blockquote class="return-page">
     <p class="return-typed"><small>TYPEWRITTEN / MARS SCENE</small><br>The gas can is for another game. <del>End of scene.</del></p>
@@ -78,7 +79,7 @@
   <p class="eyebrow">03 / GETTING STARTED</p><h2>How to play the English DOS patch</h2>
   <p class="command-note"><strong>You need:</strong> Python 3.10+, DOSBox and the installed English DOS V2 originals from the <a href="#english-floppy-reference">1992 floppy collection</a>. For the German CD edition, use the <a href="../#anleitung" hreflang="de">German guide</a>.</p>
   <div class="guide">
-    <article><span class="index">01</span><h3>Build a separate game copy</h3><p>Unzip the <a href="#english-dos-download">English patch</a> and open the Click Installer for your platform. Select the two original game folders and choose <strong>1.0</strong> (outbound only) or <strong>1.1</strong> (round trip).</p>
+    <article><span class="index">01</span><h3>Build a separate game copy</h3><p>Unzip the <a href="#english-dos-download">English patch</a> and open the Click Installer for your platform. Select the two original game folders and choose <strong>1.1</strong> (round trip, recommended) or <strong>1.0</strong> (outbound only).</p>
       <details><summary>Use Python instead of the click installer</summary>
       <p>Run the command in the extracted patch folder. Replace the first two paths with your own original game folders. The output folder must not already exist. For the one-way patch, change <code>--version 1.1</code> to <code>--version 1.0</code>.</p>
       <pre><code>python3 build.py "Originals/Zak" "Originals/Maniac" "Casa-Rohrpost-English-Play" --version 1.1</code></pre>
@@ -126,8 +127,8 @@
   <article class="return-download" id="english-dos-download" aria-labelledby="english-dos-download-title">
     <p class="eyebrow">ENGLISH DOS / TWO PATCH OPTIONS</p>
     <h3 id="english-dos-download-title">Casa Tube Mail for English DOS</h3>
-    <p>Zak said it was “for a different game.” Now the gas can has a delivery address. Choose <strong>1.0</strong> for the one-way trip from Mars to the mansion, or <strong>1.1</strong> to send Wendy’s reply back to Mars. The new dialogue is in English in both options.</p>
-    <p>The ZIP includes both patch options, a click-through installer and instructions. Bring your own matching English DOS files, Python 3.10+ and DOSBox. Game files, saved games and DOSBox are not included. Keep this install and its saves separate from the German CD builds. The installer offers only the two Casa Tube Mail versions.</p>
+    <p>Zak said it was “for a different game.” Now the gas can has a delivery address. Start with <strong>1.1</strong> for the full round trip, including Wendy’s reply, or choose <strong>1.0</strong> for the original one-way delivery. The new dialogue is in English in both options.</p>
+    <p>The ZIP includes both patch options, a click-through installer and instructions. Bring your own matching English DOS files, Python 3.10+ and DOSBox. Game files, saved games and DOSBox are not included. Keep this install and its saves separate from the German CD builds. The included installer builds either version and only accepts the matching English DOS V2 game folders.</p>
     <div class="actions"><a href="../downloads/Casa-Rohrpost-English-DOS.zip" class="button" download>↓ English DOS patch · ZIP</a><a href="../downloads/Casa-Rohrpost-English-DOS.zip.sha256" class="button secondary" download>SHA‑256</a></div>
     <details id="english-floppy-reference">
       <summary>Which English floppy edition do I need?</summary>
